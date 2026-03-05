@@ -1,0 +1,19 @@
+# Donnees (stockees dans HDFS, pas dans Git) 
+data/raw/ 
+data/processed/ 
+*.parquet 
+*.csv 
+# Modeles ML (lourds, versionnes dans HDFS ou MLflow) 
+models/ 
+*.pkl 
+# Python 
+__pycache__/ 
+*.pyc 
+.pytest_cache/ 
+htmlcov/ 
+.coverage 
+# Environnements 
+.env 
+venv/ 
+# Jupyter 
+.ipynb_checkpoints/ 
